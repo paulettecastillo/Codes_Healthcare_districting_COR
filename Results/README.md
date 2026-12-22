@@ -119,7 +119,7 @@ By β:
 | DSF | 24/135 | 514.2 | 153.0 |
 | DSF+H | 27/135 | 358.4 | 73.6 |
 
-For DSF+H, the time to the best solution is the running time of the heuristic plus the time at which the branch-and-bound finds its best solution. In DSF+H, the subproblems of the heuristic are solved with DSF without symmetry-breaking constraints and center fixing, with a time limit of 360 seconds. DSF+H reaches its best solution faster than DSF in 82 of the 135 instances. Its best solution is better than that of DSF in 15 instances, equal in 113 and worse in 7.
+For DSF+H, the time to the best solution is the running time of the heuristic plus the time at which the branch-and-bound finds its best solution. In DSF+H, the subproblems of the heuristic are solved with DSF without symmetry-breaking constraints, with a time limit of 360 seconds. DSF+H reaches its best solution faster than DSF in 82 of the 135 instances. Its best solution is better than that of DSF in 15 instances, equal in 113 and worse in 7.
 
 ### 7. Heuristic (Figure 4)
 
