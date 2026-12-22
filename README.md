@@ -1,10 +1,10 @@
 # Codes_Healthcare_districting_COR
-# Two-Level Healthcare Districting — Code and Instances
+# Multi-resource Healthcare Districting — Code and Instances
 ---
 
 ## Description
 
-This repository contains the implementation of exact and heuristic methods for the two-level healthcare districting problem. The goal is to partition a geographic region into *K* balanced and connected districts, simultaneously optimizing the allocation of primary and secondary healthcare resources.
+This repository contains the implementation of exact and heuristic methods for the multi-resource healthcare districting problem. The goal is to partition a geographic region into *K* balanced and connected districts, simultaneously optimizing the allocation of primary and secondary healthcare resources.
 
 ---
 
